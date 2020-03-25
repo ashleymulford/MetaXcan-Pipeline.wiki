@@ -11,5 +11,5 @@ All three persons mentioned above are members of the Department of Bioinformatic
 
 ## System Requirements
 
-***
-##Quick Start
+
+## Quick Start
