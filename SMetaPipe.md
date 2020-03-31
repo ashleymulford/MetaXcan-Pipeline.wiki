@@ -28,3 +28,5 @@ Below is a list of flags, their usage, and their default values. The default val
 | `--noneffect` | Heading for the non-effect allele column in the GWAS summary statistics | other_allele |
 | `--phenotype` | Heading for the phenotype column in the GWAS summary statistics | beta |
 | `--p_val` | Heading for the p-value column in the GWAS summary statistics | p_value |
+
+## Output
