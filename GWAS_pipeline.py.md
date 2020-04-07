@@ -5,7 +5,7 @@ This script is not intended to be called directly by the end-user. It is intende
 
 To call this directly from the command line:
 
-    bash SMetaPipe.sh <args>
+    python3 GWAS_pipeline.py <args>
 
 where <args> is replaced by the flags detailed below.
 
