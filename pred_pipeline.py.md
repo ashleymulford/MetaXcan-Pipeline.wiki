@@ -1,7 +1,7 @@
 # pred_pipeline
 
 ## Usage
-This script is not intended to be called directly by the end-user. It is intended to be called by the main class if the input is detected to be dosage format.
+This is intended to be called by the main wrapper if the input format is raw genotypes and phenotypes. If desired, it may be used separately; to do so follow the instructions below.
 
 To call this directly from the command line:
 
@@ -9,36 +9,43 @@ To call this directly from the command line:
 
 where `<args>` is replaced by the flags detailed below.
 
-### Example call:
-
-    python3 pred_pipeline.py --db_dir /data/amulford/gtex_v8_mashr/eqtl_dbs/ --mashr
-        --scripts_dir /data/amulford/MetaXcan/software/
-        --geno_path /data/amulford/genotypes/YRI_pred_dosages.txt.gz --dosage_genotyped
-        --sample_path /data/amulford/genotypes/samples.txt
-        --out_prefix YRI
-        --pheno_path /data/amulford/phenotypes/YRI_cape_bestpheno_noids.txt
-        --pheno_col pheno --pheno_prefix cape
-
-## Input
-- Model containing `*.db` and `*.txt.gz` files upon which the predictions will be made
-- Genotype file in dosage format
-- Samples file
-- Phenotype file
-
 ## Flags
 Below is a list of flags, their usage, and their default values.
 
 | Flag | Description | Default |
 | ---- | ----------- | ------- |
-| `--scripts_dir` | Directory containing the [MetaXcan software](https://github.com/hakyimlab/MetaXcan) |  |
-| `--db_dir` | Directory containing the prediction model (`*.db` and `*.txt.gz` files) |  |
-| `--mashr` | Used to specify that a mashr model is being used |  |
-| `--geno_path` | Path to the genotype file in dosage format `*.txt.gz` |  |
-| `--dosage_genotyped` | Used to specify if the dosages are genotypes rather than imputed |  |
-| `--sample_path` | Path to the samples file `*.txt` |  |
-| `--pheno_path` | Path to the phenotype file |  |
-| `--pheno_col` | Name of the column containing phenotype data in the phenotype file |  |
-| `--pheno_prefix` | Name of the phenotype to be added to the association output file names |  |
-| `--out_prefix` | Prefix to add to the output files |  |
+| `--scripts_dir` | Required. Directory containing the [MetaXcan software](https://github.com/hakyimlab/MetaXcan) |  |
+| `--db_dir` | Required. Directory containing the prediction models (`*.db` and `*.txt.gz` files) |  |
+| `--mashr` | Optional. Used to specify that a mashr model is being used |  |
+| `--geno_path` | Required. Path to the genotype file in dosage format `*.txt.gz` |  |
+| `--sample_path` | Required. Path to the samples file `*.txt` |  |
+| `--pheno_path` | Required. Path to the phenotype file |  |
+| `--pheno_col` | Required. Name of the column containing phenotype data in the phenotype file |  |
+| `--pheno_prefix` | Required. Name of the phenotype to be added to the association output file names |  |
+| `--out_prefix` | Required. Prefix to add to the output files |  |
+
+
+## Input Formats:
+- PredictDB Model Folder: must contain `*.db` and `*.txt.gz` (covariance) files, prediction are made based on the data in these files.
+- Genotype files in dosage format. These are separated by chromosome, i.e. the directory should contain 22 files. Each file must be gzipped. For more information please see:
+      https://github.com/hakyimlab/MetaXcan/wiki/Individual-level-PrediXcan:-introduction,-tutorials-and-manual
+- Samples file: a text (not gzipped), tab-delimited file with IDs, cannot have column names.
+- Phenotype file: a text, tab-delimited file, must have at least two columns with column names, one of which is the phenotype.
+
+
+
+### Example call:
+
+    python3 pred_pipeline.py \
+        --db_dir /data/amulford/gtex_v8_mashr/eqtl_dbs/ \
+        --mashr \
+        --scripts_dir /data/amulford/MetaXcan/software/ \
+        --geno_path /data/amulford/genotypes/YRI_pred_dosages.txt.gz 
+        --sample_path /data/amulford/genotypes/samples.txt \
+        --out_prefix YRI \
+        --pheno_path /data/amulford/phenotypes/YRI_cape_bestpheno_noids.txt \
+        --pheno_col pheno \
+        --pheno_prefix cape
+
 
 ## Output
