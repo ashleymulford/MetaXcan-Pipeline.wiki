@@ -7,7 +7,7 @@ To call this directly from the command line:
 
     python3 GWAS_pipeline.py <args>
 
-where <args> is replaced by the flags detailed below.
+where `<args>` is replaced by the flags detailed below.
 
 ### Example call:
 
