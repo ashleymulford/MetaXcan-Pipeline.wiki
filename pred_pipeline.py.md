@@ -12,17 +12,17 @@ where `<args>` is replaced by the flags detailed below.
 ## Flags
 Below is a list of flags, their usage, and their default values.
 
-| Flag | Description | Default |
-| ---- | ----------- | ------- |
-| `--scripts_dir` | Required. Directory containing the [MetaXcan software](https://github.com/hakyimlab/MetaXcan) |  |
-| `--db_dir` | Required. Directory containing the prediction models (`*.db` and `*.txt.gz` files) |  |
-| `--mashr` | Optional. Used to specify that a mashr model is being used |  |
-| `--geno_path` | Required. Path to the genotype file in dosage format `*.txt.gz` |  |
-| `--sample_path` | Required. Path to the samples file `*.txt` |  |
-| `--pheno_path` | Required. Path to the phenotype file |  |
-| `--pheno_col` | Required. Name of the column containing phenotype data in the phenotype file |  |
-| `--pheno_prefix` | Required. Name of the phenotype to be added to the association output file names |  |
-| `--out_prefix` | Required. Prefix to add to the output files |  |
+| Flag | Description |
+| -------- | ----------- |
+| `--scripts_dir` | Required. Directory containing the [MetaXcan software](https://github.com/hakyimlab/MetaXcan) |
+| `--db_dir` | Required. Directory containing the prediction models (`*.db` and `*.txt.gz` files) |
+| `--mashr` | Optional. Used to specify that a mashr model is being used |
+| `--geno_path` | Required. Path to the genotype file in dosage format `*.txt.gz` |
+| `--sample_path` | Required. Path to the samples file `*.txt` |
+| `--pheno_path` | Required. Path to the phenotype file |
+| `--pheno_col` | Required. Name of the column containing phenotype data in the phenotype file |
+| `--pheno_prefix` | Required. Name of the phenotype to be added to the association output file names |
+| `--out_prefix` | Required. Prefix to add to the output files |
 
 
 ## Input Formats:
