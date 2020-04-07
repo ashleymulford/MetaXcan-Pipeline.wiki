@@ -2,7 +2,7 @@
 
 This project was compiled by Ashley Mulford and Sam Jaros as a part of Dr. Heather Wheeler's COMP 383 Computational Biology class.
 
-All are members of the Department of Bioinformatics at Loyola University Chicago.
+All are part of the Bioinformatics Program at Loyola University Chicago.
 
 ## Overview
 Genome-Wide Association Studies (GWAS) have become an incredible tool for finding [SNPs](http://wikipedia.org/wiki/Single-nucleotide_polymorphism) associated with a given [phenotype](wikipedia.org/wiki/Phenotype). Transcriptome-Wide Association Studies (TWAS) perform a similar function while only examining the [transcriptome](https://en.wikipedia.org/wiki/Transcriptome). A normal TWAS would require phenotypic observation followed by [RNA sequencing](wikipedia.org/wiki/RNA-Seq) of tissues from across the organism. Though this is possible for small model organisms like [Anoles](anolisevodevo.space), it would be highly difficult to do for Humans.
