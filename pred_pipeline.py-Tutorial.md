@@ -31,7 +31,7 @@ Below is a list of flags, their usage, and their default values.
 - Genotype files in dosage format. Must be text not vcf. These are separated by chromosome, i.e. the directory should contain 22 files. Each file must be gzipped. For more information please see:
       https://github.com/hakyimlab/MetaXcan/wiki/Individual-level-PrediXcan:-introduction,-tutorials-and-manual
 - Samples file: a text (not gzipped), tab-delimited file with IDs, cannot have column names.
-- Phenotype file: a text, tab-delimited file, must have at least two columns with column names, one of which is the phenotype.
+- Phenotype file: a text, tab-delimited file, must have at least two columns with column names, one of which is the phenotype. Phenotype column cannot have any blanks, must have NA if no pheno for a certain individual
 
 
 ## Example call:
