@@ -23,6 +23,9 @@ Below is a list of flags, their usage, and their default values.
 | `--pheno_col` | Required. Name of the column containing phenotype data in the phenotype file |
 | `--pheno_prefix` | Required. Name of the phenotype to be added to the association output file names |
 | `--out_prefix` | Required. Prefix to add to the output files |
+| `--pred_out_dir` | Required. Directory the prediction output will go into |
+| `--assoc_out_dir` | Required. Directory the PrediXcan association output will go into |
+| `--multi_out_dir` | Required. Directory the MulTiXcan association output will go into |
 
 
 ## Input Formats:
@@ -44,7 +47,10 @@ Below is a list of flags, their usage, and their default values.
         --out_prefix YRI \
         --pheno_path /data/amulford/phenotypes/YRI_cape_bestpheno_noids.txt \
         --pheno_col pheno \
-        --pheno_prefix cape
+        --pheno_prefix cape \
+        --pred_out_dir /home/amulford/metaxcan_pipeline/predict_ouput/ \
+        --assoc_out_dir /home/amulford/metaxcan_pipeline/assoc_ouput/ \
+        --multi_out_dir /home/amulford/metaxcan_pipeline/multi_ouput/
 
 
 ## Output
