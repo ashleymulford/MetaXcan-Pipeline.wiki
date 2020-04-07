@@ -28,7 +28,7 @@ Below is a list of flags, their usage, and their default values.
 
 ## Input Formats:
 - PredictDB Model Folder: must contain `*.db` and `*.txt.gz` (covariance) files, prediction are made based on the data in these files.
-- Genotype files in dosage format. These are separated by chromosome, i.e. the directory should contain 22 files. Each file must be gzipped. For more information please see:
+- Genotype files in dosage format. Must be text not vcf. These are separated by chromosome, i.e. the directory should contain 22 files. Each file must be gzipped. For more information please see:
       https://github.com/hakyimlab/MetaXcan/wiki/Individual-level-PrediXcan:-introduction,-tutorials-and-manual
 - Samples file: a text (not gzipped), tab-delimited file with IDs, cannot have column names.
 - Phenotype file: a text, tab-delimited file, must have at least two columns with column names, one of which is the phenotype.
