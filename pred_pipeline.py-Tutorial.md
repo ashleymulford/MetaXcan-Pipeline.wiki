@@ -53,7 +53,7 @@ Below is a list of flags, their usage, and their default values.
         --multi_out_dir /home/amulford/metaxcan_pipeline/multi_ouput/
 
 ## Output
-Outputs a series of dataframes into specified directories. Predict.py output is used to generate PrediXcanAssociation.py and MulTiXcan.py association outputs. These association outputs will contain the following information/column names:
+Outputs a series of data frames into specified directories. Predict.py output is used to generate PrediXcanAssociation.py and MulTiXcan.py association outputs. These association outputs will contain the following information/column names:
 ### PrediXcanAssociation.py output:
  - gene: ENSG gene id
  - effect: the association effect size for the gene
