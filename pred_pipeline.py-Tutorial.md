@@ -11,11 +11,12 @@ where `<args>` is replaced by the flags detailed below.
 Below is a list of flags, their usage, and their default values.
 
 | Flag | Description |
-| ------------- | ---------- |
+| ------------- | -------------- |
 | `--scripts_dir` | Required. Directory containing the [MetaXcan software](https://github.com/hakyimlab/MetaXcan) |
 | `--db_dir` | Required. Directory containing the prediction models (`*.db` and `*.txt.gz` files) |
 | `--mashr` | Optional. Used to specify that a mashr model is being used |
-| `--geno_path` | Required. Path to the genotype file in dosage format `*.txt.gz` |
+| `--geno_dir` | Required. Directory containing dosage format genotype files |
+| `--geno_file_pattern` | Required. Pattern for how genotype files are named `*.txt.gz` (separated by chromosome, should have consistent naming format) |
 | `--sample_path` | Required. Path to the samples file `*.txt` |
 | `--pheno_path` | Required. Path to the phenotype file |
 | `--pheno_col` | Required. Name of the column containing phenotype data in the phenotype file |
@@ -40,7 +41,8 @@ Below is a list of flags, their usage, and their default values.
         --db_dir /data/amulford/gtex_v8_mashr/eqtl_dbs/ \
         --mashr \
         --scripts_dir /data/amulford/MetaXcan/software/ \
-        --geno_path /data/amulford/genotypes/YRI_pred_dosages.txt.gz 
+        --geno_path /data/amulford/doasges/ \
+        --geno_file_pattern chr*.txt.gz \
         --sample_path /data/amulford/genotypes/samples.txt \
         --out_prefix YRI \
         --pheno_path /data/amulford/phenotypes/YRI_cape_bestpheno_noids.txt \
