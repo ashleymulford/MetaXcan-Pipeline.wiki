@@ -13,7 +13,7 @@ where `<args>` is replaced by the flags detailed below.
 Below is a list of flags, their usage, and their default values.
 
 | Flag | Description |
-| ------------ | ---------- |
+| ---------------------- | ---------- |
 | `--scripts_dir` | Required. Directory containing the [MetaXcan software](https://github.com/hakyimlab/MetaXcan) |
 | `--db_dir` | Required. Directory containing the prediction models (`*.db` and `*.txt.gz` files) |
 | `--mashr` | Optional. Used to specify that a mashr model is being used |
