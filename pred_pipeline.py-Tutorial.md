@@ -14,7 +14,7 @@ Below is a list of flags, their usage, and their default values.
 | ------------- | -------------- |
 | `--scripts_dir` | Required. Directory containing the [MetaXcan software](https://github.com/hakyimlab/MetaXcan) |
 | `--db_dir` | Required. Directory containing the prediction models (`*.db` and `*.txt.gz` files) |
-| `--mashr` | Optional. Used to specify that a mashr model is being used |
+| `--mashr` | Optional. Used to specify that a mashr model is being used. Do not use for elastic net models. |
 | `--geno_dir` | Required. Directory containing dosage format genotype files |
 | `--geno_file_pattern` | Required. Pattern for how genotype files are named `*.txt.gz` (separated by chromosome, should have consistent naming format) |
 | `--sample_path` | Required. Path to the samples file `*.txt` |
