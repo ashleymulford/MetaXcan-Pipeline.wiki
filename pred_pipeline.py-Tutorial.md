@@ -1,5 +1,3 @@
-# pred_pipeline
-
 ## Usage
 This is intended to be called by the main wrapper if the input format is raw genotypes and phenotypes. If desired, it may be used separately; to do so follow the instructions below.
 
