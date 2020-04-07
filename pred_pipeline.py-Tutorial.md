@@ -50,5 +50,17 @@ Below is a list of flags, their usage, and their default values.
         --assoc_out_dir /home/amulford/metaxcan_pipeline/assoc_ouput/ \
         --multi_out_dir /home/amulford/metaxcan_pipeline/multi_ouput/
 
-
 ## Output
+Outputs a series of dataframes into specified directories. Predict.py output is used to generate PrediXcanAssociation.py and MulTiXcan.py association outputs. These association outputs will contain the following information/column names:
+# PrediXcanAssociation.py output:
+ - gene: ENSG gene id
+ - effect: the association effect size for the gene
+ - se: standard error calculation 
+ - z-score: association result for the gene
+ - p-value: p-value of the aforementioned statistic
+ - n_samples: the number of samples/individuals analyzed
+ - status: usually all NAs, not important
+
+# MulTiXcan.py output:
+ - gene: ENSG gene id
+ -  
