@@ -41,7 +41,7 @@ Below is a list of flags, their usage, and their default values.
         --db_dir /data/amulford/gtex_v8_mashr/eqtl_dbs/ \
         --mashr \
         --scripts_dir /data/amulford/MetaXcan/software/ \
-        --geno_path /data/amulford/doasges/ \
+        --geno_dir /data/amulford/doasges/ \
         --geno_file_pattern chr*.txt.gz \
         --sample_path /data/amulford/genotypes/samples.txt \
         --out_prefix YRI \
