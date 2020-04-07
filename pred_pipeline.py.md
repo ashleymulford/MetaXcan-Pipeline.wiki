@@ -33,8 +33,7 @@ Below is a list of flags, their usage, and their default values.
 - Phenotype file: a text, tab-delimited file, must have at least two columns with column names, one of which is the phenotype.
 
 
-
-### Example call:
+## Example call:
 
     python3 pred_pipeline.py \
         --db_dir /data/amulford/gtex_v8_mashr/eqtl_dbs/ \
