@@ -66,5 +66,12 @@ Outputs a series of data frames into specified directories. Predict.py output is
  - status: usually all NAs, not important
 
 ### MulTiXcan.py output:
- - gene: ENSG gene id
- -  
+- gene: ENSG gene id
+- p-value: overall p-value for the gene
+- n_models: number of models the gene is in
+- n_samples: number of samples/individuals analyzed
+- p_i_best: lowest p-value for the gene, in a specific tissue
+- m_i_best: tissue model with the lowest p-value for the gene
+- p_i_worst: highest p-value for the gene, in a specific tissue 
+- m_i_worst: tissue model with the highest p-value for the gene 
+- status: usually all NAs, not important
