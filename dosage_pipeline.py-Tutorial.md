@@ -32,7 +32,7 @@ Below is a list of flags, their usage, and their default values.
 - PredictDB Model Folder: must contain `*.db` and `*.txt.gz` (covariance) files, prediction are made based on the data in these files.
 - Genotype files in dosage format. Must be text not vcf. These are separated by chromosome, i.e. the directory should contain 22 files. Each file must be gzipped. For more information please see:
       https://github.com/hakyimlab/MetaXcan/wiki/Individual-level-PrediXcan:-introduction,-tutorials-and-manual
-# - ***Important Note*** about mashr models: mashr models are defined on hg38, for pipeline to work with mashr models, genotype build must also be hg38. Test data is not in hg38 and will not work with mashr models 
+- Important Note about mashr models: mashr models are defined on hg38, for pipeline to work with mashr models, genotype build must also be hg38. Test data is not in hg38 and will not work with mashr models 
 - Important Note about MESA models: only Predict.py and PrediXcanAssociation.py work with MESA models. MulTiXcan cannot be performed with MESA models and this script will not attempt to do so.
 - Samples file: a text (not gzipped), tab-delimited file with IDs, cannot have column names.
 - Phenotype file: a text, tab-delimited file, must have at least two columns with column names, one of which is the phenotype. Phenotype column cannot have any blanks, must have NA if no pheno for a certain individual
