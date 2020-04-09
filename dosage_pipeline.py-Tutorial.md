@@ -3,7 +3,7 @@ This is intended to be called by the main wrapper if the input format is raw gen
 
 To call this directly from the command line:
 
-    python3 pred_pipeline.py <args>
+    python3 dosage_pipeline.py <args>
 
 where `<args>` is replaced by the flags detailed below.
 
@@ -40,7 +40,7 @@ Below is a list of flags, their usage, and their default values.
 
 ## Example call:
 
-    python3 pred_pipeline.py \
+    python3 dosage_pipeline.py \
         --db_dir /data/amulford/gtex_v8_elastic_net/eqtl_dbs/ \
         --scripts_dir /data/amulford/MetaXcan/software/ \
         --geno_dir /data/amulford/doasges/ \
