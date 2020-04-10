@@ -39,3 +39,5 @@ This script outputs two data frames of significant genes. For inputs from dosage
 For inputs from gwas_pipeline.py, files will be named:
 - out_prefix_pheno_prefix_sassoc_sig.txt
 - out_prefix_pheno_prefix_smulti_sig.txt
+
+Files are tab-delimited and column names are the same as the pipeline outputs.
