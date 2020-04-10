@@ -21,7 +21,7 @@ Below is a list of flags, their usage, and their default values.
 
 
 ## Input Formats:
-- Important Note about output directories: All (S)PrediXcan outputs must be in one directory together. The MulTiXcan output must be in a directory by itself. Please specify these two separate directories with the corresponding flags listed above.
+- Important note about output directories: All (S)PrediXcan outputs must be in one directory together. The MulTiXcan output must be in a directory by itself. Please specify these two separate directories with the corresponding flags listed above.
 
 ## Example call:
 
