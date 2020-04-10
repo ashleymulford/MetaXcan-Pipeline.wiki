@@ -20,7 +20,7 @@ Below is a list of flags, their usage, and their default values.
 | `--gwas` | Optional. Used to specify that gwas_pipeline was used. |
 
 
-## Input Formats:
+## Input Requirement:
 - Important note about output directories: All (S)PrediXcan outputs must be in one directory together. The MulTiXcan output must be in a directory by itself. Please specify these two separate directories with the corresponding flags listed above.
 
 ## Example call:
