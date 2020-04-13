@@ -15,7 +15,7 @@ Below is a list of flags, their usage, and their default values.
 | `--assoc_out_dir` | Required. Directory the PrediXcan association output will go into |
 | `--multi_out_dir` | Required. Directory the MulTiXcan association output will go into |
 | `--out_prefix` | Required. Prefix to add to the output files |
-| `--pheno_prefix` | Required. Name of the phenotype to be added to the association output file names |
+| `--pheno_prefix` | Required if dosage_pipeline was used. Name of the phenotype to be added to the output file names |
 | `--pval` | Optional with default value 0.001. Used to specify pval threshold for choosing significant/subset of genes |
 | `--gwas` | Optional. Used to specify that gwas_pipeline was used. |
 
