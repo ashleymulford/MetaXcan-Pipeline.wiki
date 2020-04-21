@@ -15,6 +15,21 @@ detailed summary
 ### Test Data:
 
 ### Example Call:
+    python3 MetaXcan_Pipeline.py \
+    --software /data/amulford/MetaXcan/software/ \ 
+    --db_dir /data/amulford/gtex_v8_elastic_net/eqtl_dbs/ \ 
+    --chrom_anno_path chrom_anno_gtexv8.txt \
+    --geno_dir /home/amulford/MetaXcan-Pipeline/ \
+    --geno_file_pattern YRI_chr22.txt.gz \
+    --sample_path YRI_samples.txt \
+    --pheno_path YRI_cape_pheno.txt \
+    --pheno_col PHENO_CAPE \
+    --pval .0001 \
+    --pheno_prefix cape \
+    --out_prefix YRI \
+    --predi_out_dir pred_out/ \
+    --assoc_out_dir assoc_out/ \
+    --multi_out_dir multi_out/ 
 
 
 
