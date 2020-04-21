@@ -14,7 +14,7 @@ detailed summary
 
 ### Test Data:
 
-### Example Call:
+### Example call with genotype and phenotype input:
     python3 MetaXcan_Pipeline.py \
     --software /data/amulford/MetaXcan/software/ \ 
     --db_dir /data/amulford/gtex_v8_elastic_net/eqtl_dbs/ \ 
@@ -30,6 +30,8 @@ detailed summary
     --predi_out_dir pred_out/ \
     --assoc_out_dir assoc_out/ \
     --multi_out_dir multi_out/ 
+
+### Example call with GWAS summary statistics input:
 
 
 
