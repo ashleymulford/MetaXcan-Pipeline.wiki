@@ -32,8 +32,9 @@ If using genotype and phenotype data please provide the following:
 - directories for each output type
 
 If using GWAS summary statistics please provide the following:
-- 
-- 
+- GWAS summary statistics
+- other things ...
+- directories for each output type
 
 
 #### Optional:
@@ -75,25 +76,25 @@ For more information on MetaXcan output formats, please refer to https://github.
 
 | Flag | Description |
 | ------------- | -------------- |
-| `--scripts_dir` | Required. Directory containing the [MetaXcan software](https://github.com/hakyimlab/MetaXcan) |
-| `--db_dir` | Required. Directory containing the prediction models (`*.db` and `*.txt.gz` files) |
-| `--mashr` | Optional. Used to specify that mashr models are being used. Do not use for elastic net models. |
-| `--mesa` | Optional. Used to specify that a mesa models are being used. |
-| `--geno_dir` | Required. Directory containing dosage format genotype files |
-| `--geno_file_pattern` | Required. Pattern for how genotype files are named `*.txt.gz` (separated by chromosome, should have consistent naming format) |
-| `--sample_path` | Required. Path to the samples file `*.txt` |
-| `--pheno_path` | Required. Path to the phenotype file |
-| `--pheno_col` | Required. Name of the column containing phenotype data in the phenotype file |
-| `--pheno_prefix` | Required. Name of the phenotype to be added to the association output file names |
-| `--out_prefix` | Required. Prefix to add to the output files |
-| `--pred_out_dir` | Required. Directory the prediction output will go into |
-| `--assoc_out_dir` | Required. Directory the PrediXcan association output will go into |
-| `--multi_out_dir` | Required. Directory the MulTiXcan association output will go into |
+| `-s`, `--software` | Required. Directory containing the MetaXcan software (https://github.com/hakyimlab/MetaXcan). |
+| `-d`, `--db_dir` | Required. Directory containing the prediction models (`*.db` and `*.txt.gz` files). |
+| `--out_prefix` | Default is an empty string. Prefix to add to the output files. |
+| `--mashr` | Optional. Used to specify that GTEx mashr models are being used. |
+| `--mesa` | Optional. Used to specify that MESA models are being used. |
+| `--assoc_out_dir` | Required. Directory the PrediXcanAssociation.py/SPrediXcan.py output will go into. |
+| `--multi_out_dir` | Default is an empty string. Directory the MulTiXcan association output will go into. Please specify a directory unless MESA models are used. |
+| `--pval` | Default is 0.05. P-value threshold for significance when subsetting MetaXcan outputs. |
+| `--no_plot` | Optional. If specified not plots will be made. |
+| `--chrom_anno_path` | Default is chrom_anno_gtexv8.txt. Path to annotation file containing chromosome and position information for each gene. Correct path must be specified for QQ and Manhattan plots to be made. |
+|`--geno_dir`| Default is an empty string. Directory containing genotype files in dosage format. |
+| `--geno_file_pattern` | Pattern for how genotype files are named `*.txt.gz` (separated by chromosome, should have consistent naming format). |
+| `--sample_path` | Default is an empty string. Path to the samples file `*.txt`. |
+| `--pheno_path` | Default is an empty string. Path to the phenotype file. |
+| `--pheno_col` | Name of the column containing phenotype data in the phenotype file. |
+| `--pheno_prefix` | Default is an empty string. Name of the phenotype to be added to the association output file names. |
+| `--pred_out_dir` | Directory the Predict.py output will go into. |
 
-
-
-
-
+^^add rest of flags...
 
 
 ## How to run with test data:
@@ -115,7 +116,14 @@ For more information on MetaXcan output formats, please refer to https://github.
     --multi_out_dir /home/user/multi_out/ 
 
 ### Example call with GWAS summary statistics input:
-
+    python3 /home/user/MetaXan-Pipeline/MetaXcan_Pipeline.py \
+    --software /home/user/MetaXcan/software/ \ 
+    --db_dir /home/user/gtex_v8_elastic_net/eqtl_dbs/ \ 
+    --chrom_anno_path /home/user/MetaXan-Pipeline/chrom_anno_gtexv8.txt \
+.....add rest of flags.....
+    --out_prefix YRI \
+    --assoc_out_dir /home/user/sassoc_out/ \
+    --multi_out_dir /home/user/smulti_out/ 
 
 
 ## Breakdown of Scripts:
