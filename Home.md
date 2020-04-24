@@ -13,10 +13,3 @@ MetaXcan is broken down into two steps: prediction and assembly. First, PrediXca
 
 MetaXcan can use either [dosage format](zzz.bwh.harvard.edu/plink/dosage.shtml) or [GWAS summary statistics](www.ebi.ac.uk/gwas/docs/methods/summary-statistics). For dosage format, PrediXcan and MultiXcan are used. For GWAS summary statistics, SPrediXcan and SMultiXcan are used.
 
-## Purpose
-
-
-## System Requirements
-
-
-## Quick Start
