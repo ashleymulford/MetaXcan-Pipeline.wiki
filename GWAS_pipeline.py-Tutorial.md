@@ -1,5 +1,3 @@
-# GWAS_pipeline
-
 ## Usage
 This script is not intended to be called directly by the end-user. It is intended to be called by the main class if the input is detected to be a GWAS summary statistic.
 
