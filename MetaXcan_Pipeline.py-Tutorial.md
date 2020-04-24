@@ -3,7 +3,7 @@
 A wrapper script for the MetaXcan scripts developed by the Im Lab at University of Chicago.
 detailed summary
 
-### Requirement:
+### Requirement Prior to Running:
 For the script to successfully process the outputs from MetaXcan, outputs must be in separate directories and must be the only files in their corresponding directory. To accomplish this, we recommend making the following directories within your working directory prior to running:
 
 - pred_output (for Predict.py output)
