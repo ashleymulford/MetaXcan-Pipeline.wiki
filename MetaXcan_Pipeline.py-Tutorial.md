@@ -117,7 +117,7 @@ This file was created based on the comprehensive gene annotation GTF file found 
     --software /home/user/MetaXcan/software/ \ 
     --db_dir /home/user/gtex_v8_elastic_net/eqtl_dbs/ \ 
     --chrom_anno_path /home/user/MetaXan-Pipeline/chrom_anno_gtexv8.txt \
-.....add rest of flags.....
+    .....add rest of flags.....
     --out_prefix YRI \
     --assoc_out_dir /home/user/sassoc_out/ \
     --multi_out_dir /home/user/smulti_out/ 
