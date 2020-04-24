@@ -37,6 +37,8 @@ If using GWAS summary statistics please provide the following:
 - p-value threshold for subsetting significance
 - not plotting
 
+#### Note about chromosome/position annotation file provided:
+This file was created based on the comprehensive gene annotation GTF file found at https://www.gencodegenes.org/human/. This file contains many genes, but some genes contained in MetaXcan output may not be found within this file. As a result, Manhattan plots only contain genes found within both this annotation file and the MetaXcan output. If the user has a different annotation file they would like to use they may specify that rather than using the provided file.
 
 ### Outputs:
 #### If genotype and phenotype data were used as the input:
@@ -77,7 +79,7 @@ If using GWAS summary statistics please provide the following:
 | `--mashr` | Optional. Used to specify that GTEx mashr models are being used. |
 | `--mesa` | Optional. Used to specify that MESA models are being used. |
 | `--assoc_out_dir` | Required. Directory the PrediXcanAssociation.py/SPrediXcan.py output will go into. |
-| `--multi_out_dir` | Default is an empty string. Directory the MulTiXcan association output will go into. Please specify a directory unless MESA models are used. |
+| `--multi_out_dir` | Default is an empty string. Directory the MulTiXcan.py/SMulTiXcan.py association output will go into. Please specify a directory unless MESA models are used. |
 | `--pval` | Default is 0.05. P-value threshold for significance when subsetting MetaXcan outputs. |
 | `--no_plot` | Optional. If specified not plots will be made. |
 | `--chrom_anno_path` | Default is chrom_anno_gtexv8.txt. Path to annotation file containing chromosome and position information for each gene. Correct path must be specified for QQ and Manhattan plots to be made. |
@@ -134,16 +136,15 @@ For more information about this script, please see the GWAS_pipeline.py Tutorial
 Processes MetaXcan outputs from either pipeline listed above. Supersets PrediXcanAssociation.py/SPrediXcan.py outputs (one file for all output). Subsets PrediXcanAssociation.py/SPrediXcan.py and MulTiXcan.py/SMulTiXcan.py outputs by p-value threshold (uses either default (p=0.05) or specified value).
 For more information about this script, please see the prep_outputs.py Tutorial
 
-### get_pred_plot_inputs.py
-detailed summary
+### get_qqman_inputs.py
+Small python script only for use within the pipeline. Run for all MetaXcan output types. Takes flag inputs from the user and generates a file with a list of inputs to be used in qqman_plots.R.
 
 ### qqman_plots.R
-detailed summary
+Generates QQ and Manhattan plots from all MetaXcan output types. For PrediXcanAssociation.py/SPrediXcan.py output, QQ and Manhattan plots will be made for the prediction model association output with the most significant gene, based on the lowest p-value. For MulTiXcan.py/SMulTiXcan.py output, QQ and Manhattan plots will be made for the entire output data.
 
-### get_qqman_inputs.py
-detailed summary
+### get_pred_plot_inputs.py
+Small python script only for use within the pipeline. Only run if phenotype data was provided and Predict.py was run. Takes flag inputs from the user and generates a file with a list of inputs to be used in pred_express_plots.R.
 
 ### pred_express_plots.R
-detailed summary
-
+Generates predicted expression plots, which plot predicted expression levels against phenotype data for every individual. These plots can only be made if phenotype data was provided and Predict.py was run. Two plots will made by this script: one for the most significant gene hit from PrediXcanAssociation.py and one for the most significant gene hit from MulTiXcan.py. Plots will contain points (one for every individual), density measurements for the distribution of individuals, and a line of best fit as calculated by linear regression. 
 
