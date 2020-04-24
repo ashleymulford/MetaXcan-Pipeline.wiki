@@ -12,9 +12,9 @@ For the script to successfully process the outputs from MetaXcan, outputs must b
 - sassoc_output (for SPrediXcan.py output)
 - smulti_output (for SMulTiXcan.py output)
 
-To make a new directory use mkdir:
-For example:
-    mkdir pred_output
+#### To make a new directory use mkdir:
+#### For example:
+      mkdir pred_output
 
 
 
