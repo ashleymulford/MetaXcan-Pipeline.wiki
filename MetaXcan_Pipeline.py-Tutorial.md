@@ -3,6 +3,21 @@
 A wrapper script for the MetaXcan scripts developed by the Im Lab at University of Chicago.
 detailed summary
 
+### Requirement:
+For the script to successfully process the outputs from MetaXcan, outputs must be in separate directories and must be the only files in their corresponding directory. To accomplish this, we recommend making the following directories prior to running:
+
+- pred_output (for Predict.py output)
+- assoc_output (for PrediXcanAssociation.py output)
+- multi_output (for MulTiXcan.py output)
+- sassoc_output (for SPrediXcan.py output)
+- smulti_output (for SMulTiXcan.py output)
+
+To make a new directory use mkdir:
+For example:
+    mkdir pred_output
+
+
+
 ### Inputs:
 
 ### Outputs:
