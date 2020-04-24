@@ -19,7 +19,6 @@ This will create an empty directory for the corresponding output files to go int
 
 ### Inputs:
 #### Required:
-Always required:
 - MetaXcan scripts
 - Prediction models and covariances
 - input data
@@ -35,7 +34,6 @@ If using GWAS summary statistics please provide the following:
 - GWAS summary statistics
 - other things ...
 - directories for each output type
-
 
 #### Optional:
 - p-value threshold for subsetting significance
@@ -128,16 +126,16 @@ For more information on MetaXcan output formats, please refer to https://github.
 
 ## Breakdown of Scripts:
 ### dosage_pipeline.py
-brief summary
-For more information about this script, please see dosage_pipeline.py Tutorial
+For genotype/phenotype data. Runs Predict.py, PrediXcanAssociation.py, and MulTiXcan.py and outputs corresponding data frames for each script. Loops through prediction models provided. 
+For more information about this script, please see the dosage_pipeline.py Tutorial
 
 ### GWAS_pipeline.py
-brief summary
-For more information about this script, please see GWAS_pipeline.py Tutorial
+For GWAS summary statistics. Run SPrediXcan.py and SMulTiXcan.py and outputs corresponding data frames for each script. Loops through prediction models provided. 
+For more information about this script, please see the GWAS_pipeline.py Tutorial
 
 ### prep_outputs.py
-brief summary
-For more information about this script, please see prep_outputs.py Tutorial
+Processes MetaXcan outputs from either pipeline listed above. Supersets PrediXcanAssociation.py/SPrediXcan.py outputs (one file for all output). Subsets PrediXcanAssociation.py/SPrediXcan.py and MulTiXcan.py/SMulTiXcan.py outputs by p-value threshold (uses either default (p=0.05) or specified value).
+For more information about this script, please see the prep_outputs.py Tutorial
 
 ### get_pred_plot_inputs.py
 detailed summary
