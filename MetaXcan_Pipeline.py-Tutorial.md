@@ -38,7 +38,6 @@ If using GWAS summary statistics please provide the following:
 - not plotting
 
 
-
 ### Outputs:
 #### If genotype and phenotype data were used as the input:
 - Predict.py output: Predicted expression levels for every individual and gene in a prediction model; one generated per model
@@ -68,7 +67,7 @@ If using GWAS summary statistics please provide the following:
 #### For more information on MetaXcan output formats, please refer to https://github.com/hakyimlab/MetaXcan/wiki
 
 
-## Flags:
+## Flags
 
 | Flag | Description |
 | ------------- | -------------- |
