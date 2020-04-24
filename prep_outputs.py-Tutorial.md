@@ -1,6 +1,8 @@
 ## Usage
 This is intended to be called by the main wrapper for analysis after MetaXcan scripts are run. If desired, it may be used separately; to do so follow the instructions below.
 
+** In order for the script to work, outputs from MetaXcan must be in separate directories and must be the only file(s) in their corresponding directory.
+
 To call this directly from the command line:
 
     python3 prep_outputs.py <args>
