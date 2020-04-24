@@ -42,7 +42,7 @@ If using GWAS summary statistics please provide the following:
 
 
 ### Outputs:
-If genotype and phenotype data were used as the input:
+#### If genotype and phenotype data were used as the input:
 - Predict.py output: Predicted expression levels for every individual and gene in a prediction model; one generated per model
 - PrediXcanAssociation.py output: Associations between phenotype and genes in a prediction model; one generated per model
 - MulTiXcan.py output: Overall (rather than model-specific) associations between phenotype and genes; single output file
@@ -56,7 +56,7 @@ If genotype and phenotype data were used as the input:
 - Predicted Expression plot for the most significant gene from PrediXcanAssociation.py output
 - Predicted Expression plot for the most significant gene from MulTiXcan.py output
 
-If GWAS summary statistics were used as the input:
+#### If GWAS summary statistics were used as the input:
 - SPrediXcan.py output: Associations between phenotype and genes in a prediction model; one generated per model
 - SMulTiXcan.py output: Overall (rather than model-specific) associations between phenotype and genes; single output file
 - Superset of genes from SPrediXcan.py output
@@ -67,10 +67,10 @@ If GWAS summary statistics were used as the input:
 - Manhattan plot of SPrediXcan.py output for the prediction model with the most significant gene hit
 - Manhattan plot of SMulTiXcan.py output
 
-For more information on MetaXcan output formats, please refer to https://github.com/hakyimlab/MetaXcan/wiki
+#### For more information on MetaXcan output formats, please refer to https://github.com/hakyimlab/MetaXcan/wiki
 
 
-### Flags:
+## Flags:
 
 | Flag | Description |
 | ------------- | -------------- |
