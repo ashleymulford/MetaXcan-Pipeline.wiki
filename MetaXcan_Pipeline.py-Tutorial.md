@@ -75,7 +75,7 @@ This file was created based on the comprehensive gene annotation GTF file found 
 | ------------- | -------------- |
 | `-s`, `--software` | Required. Directory containing the MetaXcan software (https://github.com/hakyimlab/MetaXcan). |
 | `-d`, `--db_dir` | Required. Directory containing the prediction models (`*.db` and `*.txt.gz` files). |
-| `--out_prefix` | Default is an empty string. Prefix to add to the output files. |
+| `--out_prefix` | Required. Prefix to add to the output files. |
 | `--mashr` | Optional. Used to specify that GTEx mashr models are being used. |
 | `--mesa` | Optional. Used to specify that MESA models are being used. |
 | `--assoc_out_dir` | Required. Directory the PrediXcanAssociation.py/SPrediXcan.py output will go into. |
