@@ -82,7 +82,7 @@ This file was created based on the comprehensive gene annotation GTF file found 
 | `--mashr` | Optional. Used to specify that GTEx mashr models are being used. |
 | `--mesa` | Optional. Used to specify that MESA models are being used. |
 | `--assoc_out_dir` | Required. Directory the PrediXcanAssociation.py/SPrediXcan.py output will go into. |
-| `--multi_out_dir` | Default is a period. Directory the MulTiXcan.py/SMulTiXcan.py association output will go into. Please specify a directory unless MESA models are used. |
+| `--multi_out_dir` | Default is a period but must be specified with GTEx models, not required with mesa models. Directory the MulTiXcan.py/SMulTiXcan.py association output will go into. Please specify a directory unless MESA models are used. |
 | `--pval` | Default is 0.05. P-value threshold for significance when subsetting MetaXcan outputs. |
 | `--no_plot` | Optional. If specified not plots will be made. |
 | `--chrom_anno_path` | Default is chrom_anno_gtexv8.txt. Path to annotation file containing chromosome and position information for each gene. Correct path must be specified for QQ and Manhattan plots to be made. |
