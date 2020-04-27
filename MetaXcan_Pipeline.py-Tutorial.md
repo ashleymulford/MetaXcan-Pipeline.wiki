@@ -37,6 +37,9 @@ If using GWAS summary statistics please provide the following:
 - p-value threshold for subsetting significance
 - not plotting
 
+#### Note about mashr models:
+If mashr models are used, the genotype data or gwas summary statistics provided must be in genome build 38. mashr models are not compatible with any other genome builds and liftover must be performed prior to running the pipeline. The test data provided is in genome build 37. 
+
 #### Note about chromosome/position annotation file provided:
 This file was created based on the comprehensive gene annotation GTF file found at https://www.gencodegenes.org/human/. This file contains many genes, but some genes contained in MetaXcan output may not be found within this file. As a result, Manhattan plots only contain genes found within both this annotation file and the MetaXcan output. If the user has a different annotation file they would like to use they may specify that rather than using the provided file.
 
