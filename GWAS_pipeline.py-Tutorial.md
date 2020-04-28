@@ -45,17 +45,25 @@ Outputs a series of data frames contain gene associations into specified directo
 - effect: the association effect size for the gene
 - se: standard error calculation
 - z-score: association result for the gene
-- p-value: p-value of the aforementioned statistic
+- pvalue: p-value of the aforementioned statistic
 - n_samples: the number of samples/individuals analyzed
 - status: usually all NAs, not important
 #### SMulTiXcan.py output:
 - gene: ENSG gene id
 - gene_name: name of gene
-- p-value: overall p-value for the gene
-- n_models: number of models the gene is in
-- n_samples: number of samples/individuals analyzed
+- pvalue: overall p-value for the gene
+- n: number of models the gene is in
+- n_indep: number of independent components of variation
 - p_i_best: lowest p-value for the gene, in a specific tissue
-- m_i_best: tissue model with the lowest p-value for the gene
+- t_i_best: tissue model with the lowest p-value for the gene
 - p_i_worst: highest p-value for the gene, in a specific tissue
-- m_i_worst: tissue model with the highest p-value for the gene
+- t_i_worst: tissue model with the highest p-value for the gene
+- eigen_max:
+- eigen_min:
+- eigen_min_kept:
+- z_min:
+- z_max:
+- z_mean:
+- z_sd:
+- tmi:
 - status: usually all NAs, not important
