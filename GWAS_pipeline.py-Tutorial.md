@@ -42,12 +42,19 @@ Outputs a series of data frames contain gene associations into specified directo
 
 #### SPrediXcan.py output:
 - gene: ENSG gene id
-- effect: the association effect size for the gene
-- se: standard error calculation
-- z-score: association result for the gene
+- gene_name: name of gene
+- zscore: association result for the gene
+- effect_size: the association effect size for the gene
 - pvalue: p-value of the aforementioned statistic
-- n_samples: the number of samples/individuals analyzed
-- status: usually all NAs, not important
+- pred_perf_r2: R2 of tissue model's correlation to gene's measured transcriptome (prediction performance)
+- pred_perf_pval: pval of tissue model's correlation to gene's measured transcriptome (prediction performance)
+- pred_perf_qval: qval of tissue model's correlation to gene's measured transcriptome (prediction performance)
+- n_snps_used: number of snps from GWAS that got used in MetaXcan analysis
+- n_snps_in_cov: number of snps in the covariance matrix
+- n_snps_in_model: number of snps in the model
+- var_g: variance of the gene expression, calculated as W' * G * W (where W is the vector of SNP weights in a gene's model, W' is its transpose, and G is the covariance matrix)
+- status: reports if an error occurred, will be NA if no error
+
 #### SMulTiXcan.py output:
 - gene: ENSG gene id
 - gene_name: name of gene
@@ -60,7 +67,7 @@ Outputs a series of data frames contain gene associations into specified directo
 - t_i_worst: tissue model with the highest p-value for the gene
 - eigen_max: eigenvalue of the top independent component
 - eigen_min: eigenvalue of the last independent component
-- eigen_min_kept: 
+- eigen_min_kept: eigenvalue of the smallest independent component that was kept
 - z_min: minimum z-score of single model associations
 - z_max: maximum z-score of single model associations
 - z_mean: mean of z-scores
