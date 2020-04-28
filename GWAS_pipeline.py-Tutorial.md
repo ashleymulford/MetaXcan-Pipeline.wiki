@@ -58,12 +58,12 @@ Outputs a series of data frames contain gene associations into specified directo
 - t_i_best: tissue model with the lowest p-value for the gene
 - p_i_worst: highest p-value for the gene, in a specific tissue
 - t_i_worst: tissue model with the highest p-value for the gene
-- eigen_max:
-- eigen_min:
-- eigen_min_kept:
-- z_min:
-- z_max:
-- z_mean:
-- z_sd:
+- eigen_max: eigenvalue of the top independent component
+- eigen_min: eigenvalue of the last independent component
+- eigen_min_kept: 
+- z_min: minimum z-score of single model associations
+- z_max: maximum z-score of single model associations
+- z_mean: mean of z-scores
+- z_sd: standard deviation of z-scores
 - tmi:
 - status: usually all NAs, not important
