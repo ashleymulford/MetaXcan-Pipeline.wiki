@@ -38,7 +38,7 @@ Below is a list of flags, their usage, and their default values. The default val
 
 ## Output
 
-Outputs a series of data frames into specified directories. Predict.py output is used to generate PrediXcanAssociation.py and MulTiXcan.py association outputs. These association outputs will contain the following information/column names:
+Outputs a series of data frames contain gene associations into specified directories. These association outputs will contain the following information/column names:
 
 #### SPrediXcan.py output:
 - gene: ENSG gene id
