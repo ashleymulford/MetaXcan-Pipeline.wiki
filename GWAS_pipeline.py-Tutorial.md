@@ -40,7 +40,7 @@ Below is a list of flags, their usage, and their default values. The default val
 
 Outputs a series of data frames into specified directories. Predict.py output is used to generate PrediXcanAssociation.py and MulTiXcan.py association outputs. These association outputs will contain the following information/column names:
 
-#### PrediXcanAssociation.py output:
+#### SPrediXcan.py output:
 - gene: ENSG gene id
 - effect: the association effect size for the gene
 - se: standard error calculation
@@ -48,7 +48,7 @@ Outputs a series of data frames into specified directories. Predict.py output is
 - p-value: p-value of the aforementioned statistic
 - n_samples: the number of samples/individuals analyzed
 - status: usually all NAs, not important
-MulTiXcan.py output:
+#### SMulTiXcan.py output:
 - gene: ENSG gene id
 - p-value: overall p-value for the gene
 - n_models: number of models the gene is in
