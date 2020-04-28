@@ -50,6 +50,7 @@ Outputs a series of data frames contain gene associations into specified directo
 - status: usually all NAs, not important
 #### SMulTiXcan.py output:
 - gene: ENSG gene id
+- gene_name: name of gene
 - p-value: overall p-value for the gene
 - n_models: number of models the gene is in
 - n_samples: number of samples/individuals analyzed
