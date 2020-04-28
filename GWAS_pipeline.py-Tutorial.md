@@ -46,14 +46,13 @@ Outputs a series of data frames contain gene associations into specified directo
 - zscore: association result for the gene
 - effect_size: the association effect size for the gene
 - pvalue: p-value of the aforementioned statistic
-- pred_perf_r2: R2 of tissue model's correlation to gene's measured transcriptome (prediction performance)
-- pred_perf_pval: pval of tissue model's correlation to gene's measured transcriptome (prediction performance)
-- pred_perf_qval: qval of tissue model's correlation to gene's measured transcriptome (prediction performance)
-- n_snps_used: number of snps from GWAS that got used in MetaXcan analysis
-- n_snps_in_cov: number of snps in the covariance matrix
-- n_snps_in_model: number of snps in the model
 - var_g: variance of the gene expression, calculated as W' * G * W (where W is the vector of SNP weights in a gene's model, W' is its transpose, and G is the covariance matrix)
-- status: reports if an error occurred, will be NA if no error
+- pred_perf_r2: R2 of tissue model's correlation to gene's measured transcriptome
+- pred_perf_pval: pval of tissue model's correlation to gene's measured transcriptome
+- pred_perf_qval: qval of tissue model's correlation to gene's measured transcriptome
+- n_snps_used: number of snps from GWAS that were used
+- n_snps_in_cov: number of snps in covariance matrix
+- n_snps_in_model: number of snps in model
 
 #### SMulTiXcan.py output:
 - gene: ENSG gene id
