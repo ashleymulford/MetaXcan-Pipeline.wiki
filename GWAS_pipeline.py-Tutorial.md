@@ -37,3 +37,24 @@ Below is a list of flags, their usage, and their default values. The default val
 | `--cutoff_threshold` | Threshold of variance eigenvalues when truncating SVD | 0.4 |
 
 ## Output
+
+Outputs a series of data frames into specified directories. Predict.py output is used to generate PrediXcanAssociation.py and MulTiXcan.py association outputs. These association outputs will contain the following information/column names:
+
+PrediXcanAssociation.py output:
+gene: ENSG gene id
+effect: the association effect size for the gene
+se: standard error calculation
+z-score: association result for the gene
+p-value: p-value of the aforementioned statistic
+n_samples: the number of samples/individuals analyzed
+status: usually all NAs, not important
+MulTiXcan.py output:
+gene: ENSG gene id
+p-value: overall p-value for the gene
+n_models: number of models the gene is in
+n_samples: number of samples/individuals analyzed
+p_i_best: lowest p-value for the gene, in a specific tissue
+m_i_best: tissue model with the lowest p-value for the gene
+p_i_worst: highest p-value for the gene, in a specific tissue
+m_i_worst: tissue model with the highest p-value for the gene
+status: usually all NAs, not important
