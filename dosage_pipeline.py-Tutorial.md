@@ -56,6 +56,11 @@ Below is a list of flags, their usage, and their default values.
 
 ## Output
 Outputs a series of data frames into specified directories. Predict.py output is used to generate PrediXcanAssociation.py and MulTiXcan.py association outputs. These association outputs will contain the following information/column names:
+
+###Predict.py output:
+- columns with information from samples file (FID/IID); individuals are rows
+- one column per gene with the predicted expression level for each individual
+
 ### PrediXcanAssociation.py output:
  - gene: ENSG gene id
  - effect: the association effect size for the gene
