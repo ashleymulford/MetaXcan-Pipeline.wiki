@@ -46,7 +46,7 @@ Outputs a series of data frames contain gene associations into specified directo
 - zscore: association result for the gene
 - effect_size: the association effect size for the gene
 - pvalue: p-value of the aforementioned statistic
-- var_g: variance of the gene expression, calculated as W' * G * W (where W is the vector of SNP weights in a gene's model, W' is its transpose, and G is the covariance matrix)
+- var_g: variance of the gene expression
 - pred_perf_r2: R2 of tissue model's correlation to gene's measured transcriptome
 - pred_perf_pval: pval of tissue model's correlation to gene's measured transcriptome
 - pred_perf_qval: qval of tissue model's correlation to gene's measured transcriptome
