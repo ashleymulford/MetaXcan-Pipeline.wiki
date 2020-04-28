@@ -30,7 +30,7 @@ If using genotype and phenotype data please provide the following:
 
 If using GWAS summary statistics please provide the following:
 - GWAS summary statistics
-- other things ...
+_**- other things ...**_
 - directories for each output type
 
 #### Optional:
@@ -94,7 +94,7 @@ This file was created based on the comprehensive gene annotation GTF file found 
 | `--pheno_prefix` | Default is an empty string. Name of the phenotype to be added to the association output file names. |
 | `--pred_out_dir` | Directory the Predict.py output will go into. |
 
-^^add rest of flags...
+_**^^add rest of flags...**_
 
 
 ## How to run with test data:
@@ -120,7 +120,7 @@ This file was created based on the comprehensive gene annotation GTF file found 
     --software /home/user/MetaXcan/software/ \ 
     --db_dir /home/user/gtex_v8_elastic_net/eqtl_dbs/ \ 
     --chrom_anno_path /home/user/MetaXan-Pipeline/chrom_anno_gtexv8.txt \
-    .....add rest of flags.....
+   _** .....add rest of flags.....**_
     --out_prefix YRI \
     --assoc_out_dir /home/user/sassoc_out/ \
     --multi_out_dir /home/user/smulti_out/ 
