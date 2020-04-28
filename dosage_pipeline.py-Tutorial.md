@@ -61,17 +61,17 @@ Outputs a series of data frames into specified directories. Predict.py output is
  - effect: the association effect size for the gene
  - se: standard error calculation 
  - z-score: association result for the gene
- - p-value: p-value of the aforementioned statistic
+ - pvalue: p-value of the aforementioned statistic
  - n_samples: the number of samples/individuals analyzed
- - status: usually all NAs, not important
+ - status: reports if an error occurred, will be NA if no error
 
 ### MulTiXcan.py output:
 - gene: ENSG gene id
-- p-value: overall p-value for the gene
+- pvalue: overall p-value for the gene
 - n_models: number of models the gene is in
 - n_samples: number of samples/individuals analyzed
 - p_i_best: lowest p-value for the gene, in a specific tissue
 - m_i_best: tissue model with the lowest p-value for the gene
 - p_i_worst: highest p-value for the gene, in a specific tissue 
 - m_i_worst: tissue model with the highest p-value for the gene 
-- status: usually all NAs, not important
+- status: reports if an error occurred, will be NA if no error
