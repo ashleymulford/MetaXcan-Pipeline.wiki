@@ -65,5 +65,5 @@ Outputs a series of data frames contain gene associations into specified directo
 - z_max: maximum z-score of single model associations
 - z_mean: mean of z-scores
 - z_sd: standard deviation of z-scores
-- tmi:
-- status: usually all NAs, not important
+- tmi: estimate for number of independent components
+- status: reports if an error occurred, will be NA if no error
