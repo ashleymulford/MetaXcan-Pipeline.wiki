@@ -87,12 +87,12 @@ This file was created based on the comprehensive gene annotation GTF file found 
 | **`-s`, `--software`** | **Directory containing the [MetaXcan software](https://github.com/hakyimlab/MetaXcan).** |
 | **`-d`, `--db_dir`** | **Directory containing the prediction models (`*.db` and `*.txt.gz` files).** |
 | **`--out_prefix`** | **Prefix to add to the output files.** |
-| `--mashr` | Optional. Used to specify that GTEx mashr models are being used. |
-| `--mesa` | Optional. Used to specify that MESA models are being used. |
+| `--mashr` | Used to specify that GTEx mashr models are being used. |
+| `--mesa` | Used to specify that MESA models are being used. |
 | **`--assoc_out_dir`** | **Directory the PrediXcanAssociation.py/SPrediXcan.py output will go into.** |
 | `--multi_out_dir` | Required unless `--mesa` flag is used. Directory the MulTiXcan.py/SMulTiXcan.py association output will go into.|
 | `--pval` | Default is 0.05. P-value threshold for significance when subsetting MetaXcan outputs. |
-| `--no_plot` | Optional. If specified, no plots will be made. |
+| `--no_plot` | If specified, no plots will be made. |
 | `--chrom_anno_path` | Default is chrom_anno_gtexv8.txt. Path to annotation file containing chromosome and position information for each gene. The correct path must be specified for QQ and Manhattan plots to be made. |
 ### Dosage Flags
 **All of the flags below are required to run the dosage pipeline**
