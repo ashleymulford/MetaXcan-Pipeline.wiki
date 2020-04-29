@@ -7,21 +7,6 @@ To call this directly from the command line:
 
 where `<args>` is replaced by the flags detailed below.
 
-### Example call:
-
-    python3 /home/programs/MetaXcan-Pipeline/GWAS_pipeline.py -s /home/programs/MetaXcan/software
-        -d data/models/gtex_v8_elastic_net/eqtl_dbs
-        --snp_cov data/models/gtex_v8/gtex_v8_expression_elastic_net_snp_covariance.txt
-        -g data/GWAS/ASagrei_toepad_lamella.assoc.txt.gz
-        --out_prefix TLamella
-        --assoc_out_dir data/GWAS/assoc_out
-        --multi_out_dir data/GWAS/multi_out  
-
-## Input
-- Model containing `*.db`, `*.txt.gz`, and `*_covariance.txt` files upon which the predictions will be made
-- GWAS summary statistics to use in the predictions
-- Column names for the SNPs, p-value, effect allele, non-effect allele, and phenotype data if different from those listed in the [GWAS catalog's format](https://www.ebi.ac.uk/gwas/docs/summary-statistics-format).
-
 ## Flags
 Below is a list of flags, their usage, and their default values. The default values are based on the [GWAS Catalogue's standard format](https://www.ebi.ac.uk/gwas/docs/methods/summary-statistics). Required flags are in bold.
 
@@ -44,6 +29,21 @@ Below is a list of flags, their usage, and their default values. The default val
 | `--cutoff_condition_number` | Condition number of eigenvalues to use when truncating SVD components. | None |
 | `--cutoff_threshold` | Threshold of variance eigenvalues when truncating SVD. | None |
 | `--cutoff_trace_ratio` | Ratio of eigenvalues to trace, to use when truncating SVD. | None |
+
+## Input
+- Model containing `*.db`, `*.txt.gz`, and `*_covariance.txt` files upon which the predictions will be made
+- GWAS summary statistics to use in the predictions
+- Column names for the SNPs, p-value, effect allele, non-effect allele, and phenotype data in the GWAS summary statistics if different from those listed in the [GWAS catalog's format](https://www.ebi.ac.uk/gwas/docs/summary-statistics-format).
+
+## Example call
+
+    python3 /home/programs/MetaXcan-Pipeline/GWAS_pipeline.py -s /home/programs/MetaXcan/software
+        -d data/models/gtex_v8_elastic_net/eqtl_dbs
+        --snp_cov data/models/gtex_v8/gtex_v8_expression_elastic_net_snp_covariance.txt
+        -g data/GWAS/ASagrei_toepad_lamella.assoc.txt.gz
+        --out_prefix TLamella
+        --assoc_out_dir data/GWAS/assoc_out
+        --multi_out_dir data/GWAS/multi_out  
 
 ## Output
 
