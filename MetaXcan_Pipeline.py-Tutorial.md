@@ -18,7 +18,7 @@ This will create an empty directory for the corresponding output files to go int
 ### Inputs:
 #### Required:
 - MetaXcan scripts
-- Prediction models and covariances
+- prediction models and covariances
 - input data
 - output directory
 
@@ -30,12 +30,19 @@ If using genotype and phenotype data please provide the following:
 
 If using GWAS summary statistics please provide the following:
 - GWAS summary statistics
-_**- other things ...**_
+- SNP covariance file
+- if your summary statistics do not use the [GWAS catalog's](https://www.ebi.ac.uk/gwas/docs/summary-statistics-format) headings:
+  - name of the SNP column
+  - name of the effect allele column
+  - name of the non-effect allele column
+  - name of the phenotype column
+  - name of the p-value column
 - directories for each output type
 
 #### Optional:
 - p-value threshold for subsetting significance
 - not plotting
+- cutoff
 
 #### Note about mashr models:
 If mashr models are used, the genotype data or gwas summary statistics provided must be in genome build 38. The mashr models are not compatible with any other genome builds and liftover must be performed prior to running this pipeline. The test data provided is in genome build 37. 
@@ -73,29 +80,47 @@ This file was created based on the comprehensive gene annotation GTF file found 
 
 
 ## Flags
-
+### General flags
+**The flags bolded below are required to run either pipeline**
 | Flag | Description |
-| ------------- | -------------- |
-| `-s`, `--software` | Required. Directory containing the MetaXcan software (https://github.com/hakyimlab/MetaXcan). |
-| `-d`, `--db_dir` | Required. Directory containing the prediction models (`*.db` and `*.txt.gz` files). |
-| `--out_prefix` | Required. Prefix to add to the output files. |
+| ---- | ----------- |
+| **`-s`, `--software`** | **Directory containing the [MetaXcan software](https://github.com/hakyimlab/MetaXcan).** |
+| **`-d`, `--db_dir`** | **Directory containing the prediction models (`*.db` and `*.txt.gz` files).** |
+| **`--out_prefix`** | **Prefix to add to the output files.** |
 | `--mashr` | Optional. Used to specify that GTEx mashr models are being used. |
 | `--mesa` | Optional. Used to specify that MESA models are being used. |
-| `--assoc_out_dir` | Required. Directory the PrediXcanAssociation.py/SPrediXcan.py output will go into. |
-| `--multi_out_dir` | Default is a period but must be specified with GTEx models, not required with mesa models. Directory the MulTiXcan.py/SMulTiXcan.py association output will go into. Please specify a directory unless MESA models are used. |
+| **`--assoc_out_dir`** | **Directory the PrediXcanAssociation.py/SPrediXcan.py output will go into.** |
+| `--multi_out_dir` | Required unless `--mesa` flag is used. Directory the MulTiXcan.py/SMulTiXcan.py association output will go into.|
 | `--pval` | Default is 0.05. P-value threshold for significance when subsetting MetaXcan outputs. |
-| `--no_plot` | Optional. If specified not plots will be made. |
-| `--chrom_anno_path` | Default is chrom_anno_gtexv8.txt. Path to annotation file containing chromosome and position information for each gene. Correct path must be specified for QQ and Manhattan plots to be made. |
-|`--geno_dir`| Default is an empty string. Directory containing genotype files in dosage format. |
+| `--no_plot` | Optional. If specified, no plots will be made. |
+| `--chrom_anno_path` | Default is chrom_anno_gtexv8.txt. Path to annotation file containing chromosome and position information for each gene. The correct path must be specified for QQ and Manhattan plots to be made. |
+### Dosage Flags
+**All of the flags below are required to run the dosage pipeline**
+| Flag | Description |
+| ---- | ----------- |
+|`--geno_dir`| Directory containing genotype files in dosage format. |
 | `--geno_file_pattern` | Pattern for how genotype files are named `*.txt.gz` (separated by chromosome, should have consistent naming format). |
-| `--sample_path` | Default is an empty string. Path to the samples file `*.txt`. |
-| `--pheno_path` | Default is an empty string. Path to the phenotype file. |
+| `--sample_path` | Path to the samples file `*.txt`. |
+| `--pheno_path` | Path to the phenotype file. |
 | `--pheno_col` | Name of the column containing phenotype data in the phenotype file. |
-| `--pheno_prefix` | Default is an empty string. Name of the phenotype to be added to the association output file names. |
+| `--pheno_prefix` | Name of the phenotype to be added to the association output file names. |
 | `--pred_out_dir` | Directory the Predict.py output will go into. |
-
-_**^^add rest of flags...**_
-
+### GWAS Flags
+**The flags bolded below are required to run the dosage pipeline**
+| Flag | Description |
+| ---- | ----------- |
+| **`--gwas`** | **Runs SPrediXcan and SMulTiXcan using summary statistics.** |
+| **`--gwas_file`** | **File containing the GWAS summary statistics.** |
+| **`--snp_cov`** | **File containing the SNP covariance.** |
+| `--cutoff_condition_number` | Condition number of eigenvalues to use when truncating SVD components. |
+| `--cutoff_eigen_ratio` | Ratio of eigenvalues to the max eigenvalue, as a threshold to use when truncating SVD components. |
+| `--cutoff_threshold` | Threshold of variance eigenvalues when truncating SVD. |
+| `--cutoff_trace_ratio` | Ratio of eigenvalues to trace, to use when truncating SVD. |
+| `--snp_col` | Default is "variant_id". Name of the column containing the SNP IDs. |
+| `--effect_col` | Default is "effect_allele". Name of the column containing the effect allele. |
+| `--noneffect_col` | Default is "noneffect_alle". Name of the column containing the noneffect allele. |
+| `--phenotype_col`,`--beta_col` | Default is "beta". Name of the column containing the phenotype data. |
+| `-p`,`--p_val_col` | Default is "p_value". Name of the column containing the p-value. |
 
 ## How to run with test data:
 
@@ -120,11 +145,16 @@ _**^^add rest of flags...**_
     --software /home/user/MetaXcan/software/ \ 
     --db_dir /home/user/gtex_v8_elastic_net/eqtl_dbs/ \ 
     --chrom_anno_path /home/user/MetaXan-Pipeline/chrom_anno_gtexv8.txt \
+    --gwas \
+    --gwas_file /home/user/MetaXcan-Pipeline/YRI_GWAS_chr22_cape.assoc.txt.gz \
+    --snp_cov /home/user/gtex_v8_elastic_net/gtex_v8_expression_elastic_net_snp_smultixcan_covariance.txt \
+    --snp_col rs \
+    --effect_col allele1 \
+    --noneffect_col allele2 \
+    --p_val_col p_wald \
     --out_prefix YRI \
     --assoc_out_dir /home/user/sassoc_out/ \
-    --multi_out_dir /home/user/smulti_out/ 
-_** .....^^add rest of flags.....**_
-
+    --multi_out_dir /home/user/smulti_out/ \
 
 ## Breakdown of Scripts:
 ### dosage_pipeline.py
