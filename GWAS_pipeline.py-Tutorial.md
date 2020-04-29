@@ -32,7 +32,7 @@ Below is a list of flags, their usage, and their default values. The default val
 | **`-s`, `--software`** | **Directory containing the [MetaXcan software](https://github.com/hakyimlab/MetaXcan)** | **None** |
 | **`-g`, `--gwas_path`** | **`.assoc.txt.gz` file to be predicted upon** | **None** |
 | **`--snp_cov`** | **`*_covariance.txt` file which comes with the prediction model** | **None** |
-| **`--out_prefix`** | Text to be added to the beginning of every output file. | **None** |
+| **`--out_prefix`** | **Text to be added to the beginning of every output file.** | **None** |
 | `--assoc_out_dir` | Directory for SPrediXcan.py output | Working directory |
 | `--multi_out_dir` | Directory for SMulTiXcan.py output | Working directory |
 | `--snp_col` | Heading for the SNP column in the GWAS summary statistics | variant_id |
